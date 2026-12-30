@@ -41,6 +41,8 @@ Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): 
 2. **Desenho da solução** — onde entra IA e onde entra conferência humana: [`docs/02-desenho-solucao.md`](docs/02-desenho-solucao.md)
 3. **Protótipo em Python** — lê o PDF de exemplo e gera planilha com produto, variação e preço: [`src/extract_prices.py`](src/extract_prices.py)
 4. **Apresentação de 20 minutos** (roteiro): [`docs/03-apresentacao-20min.md`](docs/03-apresentacao-20min.md)
+5. **scikit-learn e matplotlib**: [`src/ml_analysis.py`](src/ml_analysis.py) e saída em [`output/ml-analysis.md`](output/ml-analysis.md)
+6. **SQL**: [`sql/`](sql/) · **Dashboard**: [`dashboard/index.html`](dashboard/index.html) · **Power BI**: [`powerbi/`](powerbi/)
 5. **Carta de apresentação** no modelo do candidato: [`docs/carta-apresentacao.md`](docs/carta-apresentacao.md)
 
 ## Resultado no PDF de exemplo
