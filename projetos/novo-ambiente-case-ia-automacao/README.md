@@ -1,3 +1,32 @@
+# Case Novo Ambiente — automação de tabelas de preço com IA
+
+Eu construí este protótipo para o case de Analista de IA e Automação de Processos: tabelas de preço chegam em PDF, cada uma em um formato, e hoje alguém confere e digita os preços.
+
+A solução responde às três perguntas do e-mail: discovery, desenho da solução com IA e conferência humana, e protótipo que lê o PDF e gera planilha com produto, variação e preço.
+
+Princípio: **a IA lê e organiza; a regra valida; a pessoa decide a exceção.**
+
+## Ferramentas que usei
+
+- **Python**: leitura do PDF, interpretação, validação e geração da planilha.
+- **pdfplumber**: texto e coordenadas do PDF.
+- **OCR/visão**: página escaneada marcada para conferência.
+- **openpyxl**: planilha Excel.
+- **scikit-learn e matplotlib**: preço fora do padrão e gráficos.
+- **SQL/SQLite**: base organizada com chaves, constraints, vigência, histórico e revisão humana.
+- **Power BI**: variante separada com Power Query e DAX.
+- **HTML/GitHub Pages**: dashboard pública.
+
+## Fonte e resultado
+
+PDF fictício da tabela nº 27 da Oficina Modelo Móveis, vigência a partir de 04/01/2027. Resultado: 104 itens produto/variação/preço, 90 prontos e 14 em revisão humana. Preço em branco significa sob consulta ou grade indisponível no documento.
+
+## Condições gerais em todas as etapas
+
+Preços em R$ por unidade, sem IPI de 5%. Entrega no Rio; frete fora do Rio à parte. Produção de 45 dias úteis após confirmação e sinal. Pagamento com 30% de sinal, restante na entrega e desconto de 3% à vista. Tecido do cliente COM: Grade 1 + 8%. Medidas em cm, variação de até 2 cm. Vale a tabela vigente na data do pedido. Essas regras aparecem no discovery, desenho, código, planilha, SQL, dashboard e Power BI, sem sobrescrever o preço de tabela.
+
+---
+
 # Case Novo Ambiente — IA e Automação de Processos
 
 Protótipo e planejamento para o case prático de **Analista de IA e Automação de Processos**: todo mês chegam tabelas de preço de fornecedores em PDF, cada uma num formato, e hoje alguém confere e digita os preços.

@@ -1,3 +1,4 @@
+# General conditions rule: table price stays separate from IPI, freight, discount, down payment and COM.
 #!/usr/bin/env python3
 """
 Protótipo — Case Novo Ambiente: tabelas de preço de fornecedores em PDF.

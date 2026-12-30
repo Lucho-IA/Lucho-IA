@@ -8,3 +8,7 @@
 6. **Próximos passos (1 min)** — integrar e-mail/Drive via n8n, publicar no ERP/CRM por API e treinar a equipe.
 
 Frase de fechamento: "A IA lê e organiza; a regra valida; a pessoa decide a exceção. É assim que a gente ganha velocidade sem publicar preço errado em escala."
+
+## Condições gerais na apresentação
+
+Citar em uma frase: preço de tabela é separado de IPI, frete, sinal, desconto e tecido COM. A automação monitora essas regras sem sobrescrever o preço original.

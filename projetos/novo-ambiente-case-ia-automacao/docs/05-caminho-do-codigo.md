@@ -76,3 +76,7 @@ Sintaxe: a lista com `if` dentro filtra só o que interessa; `len()` conta; `jso
 
 ## Resumo do caminho
 `PDF → extract_pages → parse_* → apply_corrections → flag_outliers → write_outputs → planilha + dashboard`
+
+## Caminho completo
+
+PDF -> Python -> planilha -> SQL -> dashboard/Power BI. Em cada etapa, status e condições gerais acompanham o item para não perder origem, vigência nem exceção.

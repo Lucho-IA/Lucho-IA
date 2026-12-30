@@ -56,3 +56,7 @@ Regra de ouro do programa: **a máquina lê e organiza; a regra valida; a pessoa
 | Outliers sinalizados | 1 |
 | Promoções com validade | 1 |
 | Sob consulta / indisponível | 2 / 2 |
+
+## Regra em todo o código
+
+Python extrai e valida; SQL guarda com constraints; dashboard e Power BI mostram. IPI, frete, desconto, sinal e COM são camadas separadas do preço de tabela.

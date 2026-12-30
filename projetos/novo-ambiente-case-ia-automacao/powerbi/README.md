@@ -26,3 +26,7 @@ O pedido do case é o mesmo: ler a tabela de preços, organizar produto/variaç�
 | `power-query.m` | Tratamento e tipagem no Power Query |
 | `measures.dax` | Medidas do dashboard |
 | `dashboard.md` | Desenho das páginas e visuais |
+
+## Condições gerais no Power BI
+
+Power BI lê a mesma base validada. IPI, desconto, sinal e COM devem ser medidas separadas, nunca alteração do preço de tabela.

@@ -18,3 +18,7 @@
 
 ## Leitura para leigos
 Verde/pronto é o que a automação resolveu sozinha. Amarelo é onde a pessoa decide. O dashboard não publica preço: ele mostra, com motivo, o que precisa de conferência.
+
+## Precisão da fonte
+
+Fonte: PDF fictício da tabela nº 27, vigência 04/01/2027. Base com 104 itens, 90 prontos e 14 em revisão humana. Branco significa sob consulta ou grade indisponível.
