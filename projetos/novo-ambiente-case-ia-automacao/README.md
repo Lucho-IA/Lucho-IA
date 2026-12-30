@@ -1,0 +1,37 @@
+# Case Novo Ambiente — IA e Automação de Processos
+
+Protótipo e planejamento para o case prático de **Analista de IA e Automação de Processos**: todo mês chegam tabelas de preço de fornecedores em PDF, cada uma num formato, e hoje alguém confere e digita os preços.
+
+**Autor:** Luiz Carlos de Sá Peixoto Uchoa Junior
+
+## Entregas
+1. **Discovery** — quem entrevistar e o que medir: [`docs/01-discovery.md`](docs/01-discovery.md)
+2. **Desenho da solução** — onde entra IA e onde entra conferência humana: [`docs/02-desenho-solucao.md`](docs/02-desenho-solucao.md)
+3. **Protótipo em Python** — lê o PDF de exemplo e gera planilha com produto, variação e preço: [`src/extrair_precos.py`](src/extrair_precos.py)
+4. **Apresentação de 20 minutos** (roteiro): [`docs/03-apresentacao-20min.md`](docs/03-apresentacao-20min.md)
+5. **Carta de apresentação** no modelo do candidato: [`docs/carta-apresentacao.md`](docs/carta-apresentacao.md)
+
+## Resultado no PDF de exemplo
+- **104 itens** produto/variação/preço extraídos das 5 páginas (inclui a página 5 escaneada, lida via OCR/visão e marcada para conferência).
+- **90 itens prontos** e **14 na fila de revisão humana** — nada é "corrigido" em silêncio.
+- Armadilhas do documento tratadas explicitamente:
+  - correção impressa que vale sobre a tabela (CAM-01 couro: R$ 7.490,00 → R$ 7.940,00);
+  - outlier provável erro de digitação (JAT-02 Grade 2: R$ 1.389,00 entre R$ 12.950,00 e R$ 15.210,00) — sinalizado, não alterado;
+  - promoção com validade (ALE-65 Freijó: R$ 1.390,00 até 31/01/2027; depois R$ 1.650,00);
+  - item que sai de linha (QUA-45 Travertino, até 31/03/2027);
+  - "sob consulta" e grade indisponível ("—") sem preço inventado;
+  - página em duas colunas separada por coordenadas; produto herdado nas linhas seguintes.
+
+## Como rodar
+```bash
+python -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python src/extrair_precos.py data/tabela-precos-exemplo.pdf \
+  --ocr-text data/pagina-5-ocr.txt --out output
+.venv/bin/python -m unittest discover -s tests -v
+```
+Saídas em `output/`: `precos.xlsx` (abas Preços, Revisão humana e Leia-me), `precos.csv`, `revisao_humana.csv` e `resumo.json`.
+
+> O PDF de exemplo tem dados fictícios, criados para o case. Em produção, o `--ocr-text` é substituído por Tesseract ou modelo de visão, e a entrada chega por e-mail/Drive via n8n, Make ou Power Automate (ver desenho da solução).
+
+## Ferramentas usadas
+Python, pdfplumber (texto e coordenadas), openpyxl (planilha), OCR/visão para página escaneada, regras determinísticas de validação (correções, outlier, promoção, sob consulta) e fila de revisão humana. IA entra na leitura de layouts novos e na classificação; preço só é publicado após validação por regra ou conferência humana.
