@@ -53,6 +53,10 @@ Documento que amarra e-mail, condições gerais, código e ferramentas: [`docs/0
 
 [`docs/09-revisao-final-e-apresentacao.md`](docs/09-revisao-final-e-apresentacao.md)
 
+## Dashboard explicada
+
+[`docs/10-dashboard-explicada.md`](docs/10-dashboard-explicada.md)
+
 ## Resultado no PDF de exemplo
 - **104 itens** produto/variação/preço extraídos das 5 páginas (inclui a página 5 escaneada, lida via OCR/visão e marcada para conferência).
 - **90 itens prontos** e **14 na fila de revisão humana** — nada é "corrigido" em silêncio.
