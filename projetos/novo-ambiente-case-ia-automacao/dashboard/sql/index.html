@@ -1,0 +1,63 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SQL visual</title><style>body{font-family:Arial,sans-serif;margin:0;background:#f6f7f9;color:#17202a}header{background:#123c4a;color:white;padding:28px}main{max-width:1180px;margin:auto;padding:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:white;border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001;margin-bottom:16px}.num{font-size:34px;font-weight:700;color:#123c4a}table{width:100%;border-collapse:collapse;background:white}th,td{padding:9px;border-bottom:1px solid #e5e8eb;text-align:left;font-size:14px}th{background:#123c4a;color:white}.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:#e8f1f4;font-weight:700}code,pre{background:#eef2f4;border-radius:8px}pre{padding:14px;overflow:auto}a{color:#0b6b8a;font-weight:700}</style></head><body><header><h1>SQL visual</h1><p>Case Novo Ambiente · visão para decidir, não só código</p></header><main><section class="card"><h2>Modelo visual</h2><p><span class="badge">suppliers</span> → <span class="badge">price_items</span> ← <span class="badge">products</span></p><p><span class="badge">price_items</span> → <span class="badge">human_review_queue</span> e <span class="badge">price_history</span></p><p><span class="badge">general_conditions</span> guarda IPI, frete, sinal, desconto, COM, medidas e vigência.</p></section>
+<section class="card"><h2>Consultas que respondem decisão</h2><table><tr><th>Pergunta</th><th>Consulta</th></tr><tr><td>O que está pronto?</td><td>status = ok</td></tr><tr><td>O que precisa de pessoa?</td><td>fila de revisão humana</td></tr><tr><td>Qual preço vale no pedido?</td><td>vigência &lt;= data do pedido</td></tr><tr><td>O que mudou?</td><td>histórico de preços</td></tr><tr><td>Qual regra comercial aplica?</td><td>condições gerais separadas do preço</td></tr></table></section>
+<section class="card"><h2>SQL das consultas</h2><pre>-- Organized queries for the SQL case
+-- Use each query when you need to answer a specific business question.
+-- Rule: never overwrite table price. IPI, freight, discount and COM are separate layers.
+
+-- 1) Summary by status
+SELECT status, COUNT(*) AS items
+FROM price_items
+GROUP BY status
+ORDER BY items DESC;
+
+-- 2) Human review queue: exceptions a person must decide
+SELECT product_code, variation, price_brl, status, note
+FROM price_items
+WHERE status &lt;&gt; &#x27;ok&#x27;
+ORDER BY status, product_code, variation;
+
+-- 3) Ready prices with IPI shown separately
+SELECT
+    product_code,
+    variation,
+    price_brl AS table_price_without_ipi,
+    ROUND(price_brl * 1.05, 2) AS invoice_price_with_ipi
+FROM price_items
+WHERE status = &#x27;ok&#x27;
+ORDER BY product_code, variation;
+
+-- 4) Customer fabric COM price: Grade 1 + 8%
+SELECT
+    product_code,
+    variation,
+    price_brl AS grade_1_price,
+    ROUND(price_brl * 1.08, 2) AS customer_fabric_com_price
+FROM price_items
+WHERE variation LIKE &#x27;%Grade 1%&#x27;
+  AND price_brl IS NOT NULL
+ORDER BY product_code;
+
+-- 5) Order simulation: down payment, balance and cash discount
+SELECT
+    product_code,
+    variation,
+    price_brl,
+    ROUND(price_brl * 0.30, 2) AS down_payment_30_percent,
+    ROUND(price_brl * 0.70, 2) AS balance_on_delivery,
+    ROUND(price_brl * 0.97, 2) AS cash_price_with_3_percent_discount
+FROM price_items
+WHERE status = &#x27;ok&#x27;
+ORDER BY product_code, variation
+LIMIT 20;
+
+-- 6) Blank prices explained by status
+SELECT status, COUNT(*) AS blank_price_items
+FROM price_items
+WHERE price_brl IS NULL
+GROUP BY status;
+
+-- 7) General conditions monitored as rules
+SELECT condition_key, condition_text, rule_type, numeric_value, monitoring_action
+FROM general_conditions
+ORDER BY condition_id;
+</pre></section><p><a href="../">Voltar para dashboard principal</a></p></main></body></html>

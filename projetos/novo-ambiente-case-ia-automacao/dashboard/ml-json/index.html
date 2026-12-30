@@ -1,0 +1,68 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>scikit-learn e JSON</title><style>body{font-family:Arial,sans-serif;margin:0;background:#f6f7f9;color:#17202a}header{background:#123c4a;color:white;padding:28px}main{max-width:1180px;margin:auto;padding:24px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:white;border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001;margin-bottom:16px}.num{font-size:34px;font-weight:700;color:#123c4a}table{width:100%;border-collapse:collapse;background:white}th,td{padding:9px;border-bottom:1px solid #e5e8eb;text-align:left;font-size:14px}th{background:#123c4a;color:white}.badge{display:inline-block;padding:3px 8px;border-radius:999px;background:#e8f1f4;font-weight:700}code,pre{background:#eef2f4;border-radius:8px}pre{padding:14px;overflow:auto}a{color:#0b6b8a;font-weight:700}</style></head><body><header><h1>scikit-learn e JSON</h1><p>Case Novo Ambiente · visão para decidir, não só código</p></header><main><section class="grid"><div class="card"><div class="num">100</div>itens com preço analisados</div><div class="card"><div class="num">3</div>outliers sinalizados</div><div class="card"><div class="num">R$ 1.189,88</div>estimativa por grade</div></section>
+<section class="card"><h2>scikit-learn: por quê</h2><p>A regra trata o que o PDF declara. O IsolationForest procura preço estranho que o PDF não avisou, comparando cada preço com a mediana do próprio produto. Ele sinaliza; a pessoa decide.</p><table><tr><th>Item</th><th>Preço</th><th>Leitura</th></tr><tr><td>JAT-02 Grade 2</td><td>R$ 1.389,00</td><td>Outlier clássico entre 12.950 e 15.210</td></tr><tr><td>CAM-01 Couro</td><td>R$ 7.940,00</td><td>Correção impressa, já em revisão</td></tr><tr><td>JUC-01 Couro</td><td>R$ 7.350,00</td><td>Couro destoa das grades, já em revisão</td></tr></table></section>
+<section class="card"><h2>JSON: recibo da execução</h2><pre>{
+  &quot;source&quot;: {
+    &quot;file&quot;: &quot;tabela-precos-exemplo.pdf&quot;,
+    &quot;supplier_table&quot;: &quot;Oficina Modelo Móveis - tabela nº 27&quot;,
+    &quot;valid_from&quot;: &quot;2027-01-04&quot;,
+    &quot;pages&quot;: 5,
+    &quot;scanned_pages&quot;: [
+      5
+    ]
+  },
+  &quot;result&quot;: {
+    &quot;total_items&quot;: 104,
+    &quot;ready_items&quot;: 90,
+    &quot;human_review_queue&quot;: 14,
+    &quot;automation_rate_percent&quot;: 86.5,
+    &quot;by_status&quot;: {
+      &quot;ok&quot;: 90,
+      &quot;review&quot;: 9,
+      &quot;promotion&quot;: 1,
+      &quot;on_request&quot;: 2,
+      &quot;unavailable&quot;: 2
+    }
+  },
+  &quot;decision_rule&quot;: {
+    &quot;ok&quot;: &quot;publish&quot;,
+    &quot;review&quot;: &quot;human_decides&quot;,
+    &quot;promotion&quot;: &quot;publish_with_validity&quot;,
+    &quot;on_request&quot;: &quot;ask_supplier&quot;,
+    &quot;unavailable&quot;: &quot;do_not_publish_price&quot;
+  },
+  &quot;general_conditions&quot;: {
+    &quot;currency&quot;: &quot;BRL&quot;,
+    &quot;unit&quot;: &quot;per_unit&quot;,
+    &quot;ipi_percent_separate&quot;: 5,
+    &quot;delivery_city_included&quot;: &quot;Rio de Janeiro&quot;,
+    &quot;freight_outside_rio&quot;: &quot;quoted_separately&quot;,
+    &quot;production_business_days_after_confirmation_and_down_payment&quot;: 45,
+    &quot;down_payment_percent&quot;: 30,
+    &quot;cash_discount_percent&quot;: 3,
+    &quot;com_rule&quot;: &quot;Grade 1 + 8%&quot;,
+    &quot;com_extra_fabric_percent&quot;: 10,
+    &quot;measurements_unit&quot;: &quot;cm&quot;,
+    &quot;measurement_tolerance_cm&quot;: 2,
+    &quot;price_validity_rule&quot;: &quot;table valid on order date&quot;
+  },
+  &quot;exceptions_found&quot;: [
+    &quot;CAM-01 leather correction 7490.00 -&gt; 7940.00&quot;,
+    &quot;JAT-02 Grade 2 outlier 1389.00 flagged, not corrected&quot;,
+    &quot;ALE-65 promotion until 2027-01-31&quot;,
+    &quot;QUA-45 discontinued after 2027-03-31&quot;,
+    &quot;on_request and unavailable kept without invented price&quot;,
+    &quot;page 5 scanned items marked for human review&quot;
+  ],
+  &quot;tools&quot;: {
+    &quot;python&quot;: &quot;read, interpret, validate and generate files&quot;,
+    &quot;pdfplumber&quot;: &quot;text and coordinates&quot;,
+    &quot;ocr_vision&quot;: &quot;scanned page transcription&quot;,
+    &quot;openpyxl&quot;: &quot;Excel decision workbook&quot;,
+    &quot;scikit_learn&quot;: &quot;outlier signal and grade regression support&quot;,
+    &quot;matplotlib&quot;: &quot;charts&quot;,
+    &quot;sql_sqlite&quot;: &quot;organized base with constraints and history&quot;,
+    &quot;power_bi&quot;: &quot;separate management view&quot;,
+    &quot;html_dashboard&quot;: &quot;public decision view&quot;
+  },
+  &quot;why_json&quot;: &quot;summary.json is the machine-readable receipt of the run: source, result, decision rule, general conditions, exceptions and tools. It lets another system check what happened without reading the spreadsheet.&quot;
+}</pre></section><p><a href="../">Voltar para dashboard principal</a></p></main></body></html>
