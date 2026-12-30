@@ -1,4 +1,4 @@
-# Orientações do case — Novo Ambiente
+# Orientações do case — Empresa Novo Ambiente
 
 ## A vaga
 **Analista de IA e Automação de Processos.** A Novo Ambiente vende mobiliário de alto padrão para residências, escritórios de arquitetura e empresas, com lojas e centros de distribuição no Rio de Janeiro e em São Paulo. Já usa agentes de IA no comercial e na gestão e quer levar automação a compras, estoque, expedição, montagem, financeiro e atendimento.
@@ -16,7 +16,7 @@ Busca uma pessoa que descubra onde está o trabalho manual, construa a automaç�
 ### Requisitos e desejáveis
 Automações ou agentes de IA em uso numa empresa, com resultado demonstrável; ferramentas de automação e APIs REST, webhooks e JSON; Python ou JavaScript e SQL; mapeamento de processos com as áreas; pelo menos 3 anos de experiência profissional; superior completo ou em andamento em área correlata; comunicação escrita e presença na operação; viagens periódicas a São Paulo. Desejável: MCP, RAG e evals, painéis de indicadores, integração com ERP/WMS/CRM, varejo/distribuição/logística, LGPD em integrações e inglês para documentação técnica. Contrato PJ, remuneração de R$ 9.000 a R$ 12.000 por mês conforme experiência.
 
-## O case prático (e-mail recebido em 28/12/2026)
+## O case prático 
 **O problema.** Todo mês chegam tabelas de preço de fornecedores em PDF, cada uma num formato. Hoje alguém confere e digita os preços.
 
 **O que foi pedido, em até 3 dias do recebimento:**
