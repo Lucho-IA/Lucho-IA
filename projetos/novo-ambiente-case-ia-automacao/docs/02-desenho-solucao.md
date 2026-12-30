@@ -56,3 +56,7 @@ Python + pdfplumber lê texto e coordenadas (separa a página em duas colunas), 
 | Fornecedor mudar layout | Alerta de queda de confiança + volta para revisão total daquele fornecedor |
 | Promoção vencida publicada | Validade como campo; publicação bloqueia item vencido |
 | Erro do fornecedor (outlier) | Fila de revisão e confirmação com Compras/fornecedor, sem correção silenciosa |
+
+## Revisão: regras calculáveis e SQL
+
+Preço de tabela, IPI, frete, desconto e tecido COM são camadas separadas. A solução organiza os 104 itens em SQL para consulta por vigência, histórico, fila de revisão humana e simulação de pedido sem sobrescrever o preço original do PDF.

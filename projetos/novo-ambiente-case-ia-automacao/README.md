@@ -38,3 +38,7 @@ Saídas em `output/`: `prices.xlsx` (abas Preços, Revisão humana e Leia-me), `
 
 ## Ferramentas usadas
 Python, pdfplumber (texto e coordenadas), openpyxl (planilha), OCR/visão para página escaneada, regras determinísticas de validação (correções, outlier, promoção, sob consulta) e fila de revisão humana. IA entra na leitura de layouts novos e na classificação; preço só é publicado após validação por regra ou conferência humana.
+
+## Revisão local: condições gerais e SQL
+
+Após revisão de Luiz Carlos, as condições gerais do PDF foram transformadas em regras monitoradas e foi criada uma camada SQL local em `sql/`, com `schema.sql`, `load_prices.py` e `queries.sql`. A base `output/prices.db` carrega 104 itens e 14 exceções para revisão humana. Documento da revisão: `docs/06-condicoes-gerais-e-sql.md`.

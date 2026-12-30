@@ -31,3 +31,7 @@ Método: entrevista curta + acompanhar 2 ou 3 tabelas reais de ponta a ponta (sh
 
 ## Critério de sucesso do piloto
 Processar 1 fornecedor real por 1 ciclo mensal medindo: tempo antes/depois, % automático sem toque, % enviado à revisão, erro que escapou e ganho em horas. Só escala se erro que escapa for menor que o processo manual.
+
+## Revisão: condições gerais
+
+Financeiro e operações devem validar as condições gerais como regras do pedido: IPI de 5% na nota, frete fora do Rio à parte, produção de 45 dias úteis após confirmação e sinal, pagamento com 30% de sinal, desconto de 3% à vista, tecido do cliente COM com Grade 1 + 8%, medidas em cm com variação de até 2 cm e tabela vigente na data do pedido.
