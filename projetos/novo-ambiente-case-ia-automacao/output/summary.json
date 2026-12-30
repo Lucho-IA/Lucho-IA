@@ -1,19 +1,66 @@
 {
-  "file": "tabela-precos-exemplo.pdf",
-  "pages": 5,
-  "scanned_pages": [
-    5
+  "source": {
+    "file": "tabela-precos-exemplo.pdf",
+    "supplier_table": "Oficina Modelo Móveis - tabela nº 27",
+    "valid_from": "2027-01-04",
+    "pages": 5,
+    "scanned_pages": [
+      5
+    ]
+  },
+  "result": {
+    "total_items": 104,
+    "ready_items": 90,
+    "human_review_queue": 14,
+    "automation_rate_percent": 86.5,
+    "by_status": {
+      "ok": 90,
+      "review": 9,
+      "promotion": 1,
+      "on_request": 2,
+      "unavailable": 2
+    }
+  },
+  "decision_rule": {
+    "ok": "publish",
+    "review": "human_decides",
+    "promotion": "publish_with_validity",
+    "on_request": "ask_supplier",
+    "unavailable": "do_not_publish_price"
+  },
+  "general_conditions": {
+    "currency": "BRL",
+    "unit": "per_unit",
+    "ipi_percent_separate": 5,
+    "delivery_city_included": "Rio de Janeiro",
+    "freight_outside_rio": "quoted_separately",
+    "production_business_days_after_confirmation_and_down_payment": 45,
+    "down_payment_percent": 30,
+    "cash_discount_percent": 3,
+    "com_rule": "Grade 1 + 8%",
+    "com_extra_fabric_percent": 10,
+    "measurements_unit": "cm",
+    "measurement_tolerance_cm": 2,
+    "price_validity_rule": "table valid on order date"
+  },
+  "exceptions_found": [
+    "CAM-01 leather correction 7490.00 -> 7940.00",
+    "JAT-02 Grade 2 outlier 1389.00 flagged, not corrected",
+    "ALE-65 promotion until 2027-01-31",
+    "QUA-45 discontinued after 2027-03-31",
+    "on_request and unavailable kept without invented price",
+    "page 5 scanned items marked for human review"
   ],
-  "applied_corrections": [
-    "CAM-01 Única · Couro: 7.490,00 -> 7.940,00."
-  ],
-  "total_items": 104,
-  "review_queue": 14,
-  "by_status": {
-    "ok": 90,
-    "on_request": 2,
-    "promotion": 1,
-    "review": 9,
-    "unavailable": 2
-  }
+  "tools": {
+    "python": "read, interpret, validate and generate files",
+    "pdfplumber": "text and coordinates",
+    "ocr_vision": "scanned page transcription",
+    "openpyxl": "Excel decision workbook",
+    "scikit_learn": "outlier signal and grade regression support",
+    "matplotlib": "charts",
+    "sql_sqlite": "organized base with constraints and history",
+    "power_bi": "separate management view",
+    "html_dashboard": "public decision view"
+  },
+  "why_json": "summary.json is the machine-readable receipt of the run: source, result, decision rule, general conditions, exceptions and tools. It lets another system check what happened without reading the spreadsheet."
 }

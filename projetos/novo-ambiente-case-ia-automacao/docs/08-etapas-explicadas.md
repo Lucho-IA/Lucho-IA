@@ -136,6 +136,14 @@ Abas: Preços, Revisão humana, Leia-me, Regras de decisão, Condições gerais 
 
 Como explicar: o Excel é a mesa de decisão. A pessoa vê o item, o motivo da exceção, a regra aplicável e decide sem apagar a origem do dado.
 
+## Etapa 7B — JSON como recibo da execução
+
+Arquivo: `output/summary.json`.
+
+O JSON não é só um resumo de contagem. Ele é o recibo legível por máquina da execução: fonte do PDF, vigência, resultado 104/90/14, regra de decisão por status, condições gerais, exceções encontradas, ferramentas usadas e motivo de cada camada.
+
+Por quê: outro sistema, auditoria ou pessoa consegue conferir o que aconteceu sem abrir a planilha. Se o CSV é a base geral importada, o JSON é a ata da rodada.
+
 ## Etapa 8 — scikit-learn e matplotlib
 
 Arquivo: `src/ml_analysis.py`. Saída: `output/ml-analysis.md`, `output/chart-status.png` e `output/chart-price-by-grade.png`.
