@@ -1,5 +1,5 @@
-# ML supports review only; it never overwrites table price or general conditions.
 #!/usr/bin/env python3
+# ML supports review only; it never overwrites table price or general conditions.
 """
 Análise complementar do case com scikit-learn e matplotlib.
 

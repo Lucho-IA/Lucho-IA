@@ -49,6 +49,10 @@ Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): 
 
 Documento que amarra e-mail, condições gerais, código e ferramentas: [`docs/08-etapas-explicadas.md`](docs/08-etapas-explicadas.md).
 
+## Revisão final e apresentação
+
+[`docs/09-revisao-final-e-apresentacao.md`](docs/09-revisao-final-e-apresentacao.md)
+
 ## Resultado no PDF de exemplo
 - **104 itens** produto/variação/preço extraídos das 5 páginas (inclui a página 5 escaneada, lida via OCR/visão e marcada para conferência).
 - **90 itens prontos** e **14 na fila de revisão humana** — nada é "corrigido" em silêncio.
