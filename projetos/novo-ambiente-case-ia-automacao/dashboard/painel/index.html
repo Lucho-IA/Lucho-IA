@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel explicado — Case Novo Ambiente</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f6f7f9;color:#17202a}
+header{background:#123c4a;color:#fff;padding:32px}
+main{max-width:1180px;margin:auto;padding:24px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px #0001;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.swatch{height:72px;border-radius:12px;color:#fff;padding:12px;font-weight:700}
+table{width:100%;border-collapse:collapse}th,td{padding:9px;border-bottom:1px solid #e5e8eb;text-align:left}th{background:#123c4a;color:#fff}
+pre{background:#eef2f4;padding:14px;border-radius:8px;overflow:auto}
+a{color:#0b6b8a;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+<h1>Painel explicado</h1>
+<p>Cada etapa da dashboard, cada consulta, escolha de linguagem e escolha de cor.</p>
+</header>
+<main>
+<section class="card">
+<h2>1. Começo da dashboard</h2>
+<p>O topo apresenta problema, solução e resultado: 104 itens, 90 prontos, 14 em decisão humana e 86,5% de automação inicial. A frase central é: a IA lê e organiza; a regra valida; a pessoa decide a exceção.</p>
+</section>
+<section class="card">
+<h2>2. Fonte dos dados</h2>
+<p>PDF fictício da Oficina Modelo Móveis, tabela nº 27, vigência a partir de 04/01/2027, 5 páginas. Página 5 escaneada lida por OCR/visão e marcada para conferência.</p>
+</section>
+<section class="card">
+<h2>3. Calculadora interativa</h2>
+<p>Escolha do item e aplicação das regras: IPI 5%, desconto à vista 3%, COM Grade 1 + 8%, frete fora do Rio à parte, sinal de 30%, saldo e prazo de 45 dias úteis após confirmação e sinal.</p>
+<pre>preço final = base ou COM
+se IPI: preço final × 1,05
+se à vista: preço final × 0,97
+sinal = preço final × 0,30
+saldo = preço final × 0,70</pre>
+</section>
+<section class="card">
+<h2>4. Condições gerais</h2>
+<table>
+<tr><th>Regra</th><th>Como aparece no painel</th></tr>
+<tr><td>IPI</td><td>Coluna e calculadora separadas do preço base</td></tr>
+<tr><td>Frete</td><td>Rio pela tabela; fora do Rio cotar à parte</td></tr>
+<tr><td>Prazo</td><td>45 dias úteis após confirmação e sinal</td></tr>
+<tr><td>Pagamento</td><td>Sinal 30%, saldo na entrega, 3% à vista</td></tr>
+<tr><td>COM</td><td>Grade 1 + 8%, tecido com 10% a mais</td></tr>
+<tr><td>Medidas</td><td>cm, variação de até 2 cm</td></tr>
+<tr><td>Vigência</td><td>Tabela vigente na data do pedido</td></tr>
+</table>
+</section>
+<section class="card">
+<h2>5. Exceções e status</h2>
+<table>
+<tr><th>Status</th><th>Linguagem simples</th><th>Decisão</th></tr>
+<tr><td>ok</td><td>Pronto</td><td>Publicar</td></tr>
+<tr><td>review</td><td>Precisa de pessoa</td><td>Conferir e decidir</td></tr>
+<tr><td>promotion</td><td>Promoção com validade</td><td>Publicar com prazo</td></tr>
+<tr><td>on_request</td><td>Sob consulta</td><td>Consultar fornecedor</td></tr>
+<tr><td>unavailable</td><td>Grade indisponível</td><td>Não publicar preço</td></tr>
+</table>
+</section>
+<section class="card">
+<h2>6. Consultas por trás do painel</h2>
+<pre>-- Prontos para publicar
+SELECT * FROM price_items WHERE status = 'ok';
+
+-- Decisão humana
+SELECT * FROM human_review_queue;
+
+-- Preço vigente na data do pedido
+SELECT * FROM price_items
+WHERE valid_from &lt;= :order_date
+ORDER BY valid_from DESC;
+
+-- Histórico de alteração
+SELECT * FROM price_history WHERE item_id = :item_id;</pre>
+</section>
+<section class="card">
+<h2>7. Escolha de linguagem</h2>
+<table>
+<tr><th>Linguagem/ferramenta</th><th>Por que foi escolhida</th></tr>
+<tr><td>Python</td><td>Ler PDF, interpretar, validar e gerar arquivos</td></tr>
+<tr><td>SQL</td><td>Organizar base, chaves, constraints, vigência e histórico</td></tr>
+<tr><td>HTML/CSS/JavaScript</td><td>Dashboard pública e calculadora interativa</td></tr>
+<tr><td>Power Query/DAX</td><td>Variante Power BI para gestão</td></tr>
+<tr><td>scikit-learn/matplotlib</td><td>Sinalizar outlier e desenhar gráficos</td></tr>
+</table>
+</section>
+<section class="card">
+<h2>8. Escolha de cores</h2>
+<div class="grid">
+<div class="swatch" style="background:#123c4a">Azul petróleo<br>confiança e cabeçalho</div>
+<div class="swatch" style="background:#1f7a5c">Verde<br>pronto e automação</div>
+<div class="swatch" style="background:#c0392b">Vermelho<br>exceção e revisão</div>
+<div class="swatch" style="background:#d4a017;color:#17202a">Amarelo<br>promoção e atenção</div>
+<div class="swatch" style="background:#f6f7f9;color:#17202a;border:1px solid #d7e0e6">Cinza claro<br>fundo limpo</div>
+</div>
+<p>Cor não é enfeite: ela separa pronto, atenção e decisão humana sem precisar ler tudo.</p>
+</section>
+<section class="card">
+<h2>9. Por que isso é dashboard</h2>
+<p>Porque mostra fonte, indicador, gráfico, exceção, regra aplicada, calculadora e tabela final em uma experiência visual de decisão. Código fica no Git; decisão fica no painel.</p>
+<p><a href="../">Voltar para dashboard principal</a></p>
+</section>
+</main>
+</body>
+</html>
