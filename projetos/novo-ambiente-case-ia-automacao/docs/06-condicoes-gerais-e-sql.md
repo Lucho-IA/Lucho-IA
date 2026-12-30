@@ -1,6 +1,6 @@
 # Condições gerais monitoradas e case SQL
 
-## Revisão de Luiz Carlos
+## Revisão 
 
 As condições gerais do PDF não são rodapé. Elas mudam preço final, prazo, pagamento e decisão de pedido. Por isso foram transformadas em regras monitoradas em todas as etapas: discovery, desenho da solução, código, planilha, dashboard, Power BI e SQL.
 
