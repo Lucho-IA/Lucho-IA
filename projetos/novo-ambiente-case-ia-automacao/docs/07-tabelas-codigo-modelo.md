@@ -390,3 +390,14 @@ São 104 itens. Cada linha é produto + variação + preço/status.
 
 ## Como eu explico na apresentação
 Eu não automatizei só a leitura. Eu organizei a regra do negócio: preço de tabela separado de IPI, frete, desconto e tecido COM; exceção separada para decisão humana; SQL com chaves e constraints para não duplicar nem perder a origem do dado.
+
+
+## Cardinalidades e modelo conceitual
+
+- suppliers 1:N price_items
+- products 1:N price_items
+- price_items 1:N human_review_queue
+- price_items 1:N price_history
+- general_conditions aplica regra sem sobrescrever preço
+
+Processo: PDF → Python → CSV geral → SQL com constraints → consulta por vigência/status → dashboard/Power BI → decisão humana.
