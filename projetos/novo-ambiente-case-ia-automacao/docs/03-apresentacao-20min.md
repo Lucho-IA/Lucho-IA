@@ -108,3 +108,12 @@ Fechamento: eu não automatizei só a digitação. Eu organizei a regra do negó
 
 
 Documento de apoio com todas as etapas explicadas: `docs/08-etapas-explicadas.md`.
+
+
+## JSON como recibo da execução
+
+O `summary.json` entra na apresentação porque prova fonte, vigência, resultado 104/90/14, regra de decisão, condições gerais, exceções e ferramentas. CSV é a base geral; JSON é a ata da rodada.
+
+## Código explicado dentro da apresentação
+
+Protótipo e código explicado são uma coisa só: etapa, função, entrada, saída e decisão.

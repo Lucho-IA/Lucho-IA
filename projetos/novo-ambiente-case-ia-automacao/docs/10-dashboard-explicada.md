@@ -44,3 +44,8 @@ A tabela mostra os 104 itens com preço base, com IPI, à vista, sinal de 30%, C
 - SQL visual: modelo, cardinalidades e processo.
 - Power BI visual: modelo, DAX e desenho do relatório.
 - scikit-learn e matplotlib: gráficos e sinalização de preço fora do padrão.
+
+
+## Por que o clique muda o preço
+
+Cada botão aplica uma regra do fornecedor sobre a mesma base: IPI soma 5%, à vista reduz 3%, COM troca a referência para Grade 1 + 8%, fora do Rio sinaliza frete à parte. Sinal de 30% e saldo recalculam sobre o preço final.

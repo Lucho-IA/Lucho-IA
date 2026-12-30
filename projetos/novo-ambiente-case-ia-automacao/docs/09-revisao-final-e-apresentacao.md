@@ -34,3 +34,10 @@ Vitrine visual pública com fonte, gráficos, alterações, condições gerais a
 10. SQL/Power BI/dashboard: organizar, consultar e visualizar para decisão.
 11. Piloto: um fornecedor, um ciclo, medir tempo, automação, erro e custo.
 12. Fechamento: velocidade sem publicar preço errado em escala.
+
+
+## Revisão do que foi montado e mudado
+
+Montado: discovery, desenho, protótipo Python, CSV geral, Excel de decisão, JSON recibo, SQL com cardinalidades, Power BI separado, scikit-learn/matplotlib, dashboard limpa com gráficos e calculadora, painel explicado e PowerPoint final.
+
+Mudado após revisão: condições gerais aplicadas na tabela, COM Grade 1 + 8%, dashboard reconstruída limpa, gráficos visíveis, status em linguagem simples e apresentação como venda de sistema novo.

@@ -1,38 +1,79 @@
 # Guia de leitura — comece aqui
 
-Você não precisa ler tudo de uma vez. Siga esta ordem:
+Este guia mostra a ordem certa para entender o projeto sem misturar temas. Cada parte tem uma função: pedido, discovery, desenho, código, dados, SQL, dashboard e apresentação.
 
-## 1. Entenda o case em 2 minutos
-Leia o `README.md` da pasta do projeto. Ele resume o problema, as entregas e o resultado: 104 itens extraídos, 90 prontos e 14 para revisão humana.
+## 1. Entenda o pedido
 
-## 2. Resposta 1 do case — discovery
+Arquivo: `docs/00-orientacoes-do-case.md`
+
+Problema: tabelas de preço em PDF chegam todo mês em formatos diferentes e hoje são conferidas e digitadas manualmente.
+
+Pedido: discovery, desenho da solução e protótipo que lê o PDF e gera planilha com produto, variação e preço.
+
+## 2. Discovery
+
 Arquivo: `docs/01-discovery.md`
-Responde: quem entrevistar, o que medir e como provar o ganho antes de automatizar.
 
-## 3. Resposta 2 do case — desenho da solução
+Quem entrevistar, o que medir e como provar ganho antes de automatizar.
+
+## 3. Desenho da solução
+
 Arquivo: `docs/02-desenho-solucao.md`
-Responde: onde entra a IA, onde entra a conferência humana e como o fluxo funciona de ponta a ponta.
 
-## 4. Resposta 3 do case — protótipo
-Arquivo: `src/extract_prices.py`
-É o script em Python que lê o PDF e gera a planilha. Você não precisa decorar o código: saiba explicar a entrada (PDF), o processamento (leitura, normalização e validação) e a saída (planilha com fila de revisão).
+Arquitetura do fluxo: PDF → leitura → interpretação → validação → revisão humana → base validada.
 
-## 5. Resultado para conferir
+## 4. Condições gerais como regra de negócio
+
+Arquivos: `docs/03-apresentacao-20min.md` e `docs/06-condicoes-gerais-e-sql.md`
+
+IPI, frete, prazo, sinal, desconto, COM, medidas e vigência são regras separadas do preço base.
+
+## 5. Protótipo e código explicado
+
+Arquivos: `src/extract_prices.py`, `docs/04-codigo-explicado.md` e `docs/05-caminho-do-codigo.md`
+
+Leia como uma coisa só: etapa, função, entrada, saída e decisão. Python lê o PDF, interpreta produto/variação/preço, valida exceção e gera os arquivos.
+
+## 6. Dados gerados
+
 Pasta: `output/`
-- `prices.csv` — todos os itens produto/variação/preço.
-- `human_review.csv` — só o que precisa de conferência, com o motivo.
-- `summary.json` — contadores do processamento.
 
-## 6. Para apresentar
-Arquivo: `docs/03-apresentacao-20min.md`
-Roteiro minuto a minuto da entrevista com o gestor.
+- `prices.csv`: base geral importada.
+- `prices_enriched.csv`: preço base com regras aplicadas.
+- `human_review.csv`: exceções para decisão humana.
+- `prices.xlsx`: mesa de decisão.
+- `summary.json`: recibo da execução.
 
-## 7. Carta
-Arquivo: `docs/carta-apresentacao.md`
-Carta no seu modelo, adaptada para esta vaga.
+## 7. SQL e modelo
 
-## Frase que resume tudo
-"A IA lê e organiza; a regra valida; a pessoa decide a exceção. Assim a gente ganha velocidade sem publicar preço errado em escala."
+Arquivos: `sql/` e `docs/07-tabelas-codigo-modelo.md`
 
+Modelo, tabelas, chaves, constraints, cardinalidades, processo e consultas.
 
-Documento de apoio com todas as etapas explicadas: `docs/08-etapas-explicadas.md`.
+## 8. Etapas explicadas
+
+Arquivo: `docs/08-etapas-explicadas.md`
+
+Resumo das funções e ferramentas sem repetir o código inteiro.
+
+## 9. Revisão final
+
+Arquivo: `docs/09-revisao-final-e-apresentacao.md`
+
+Revisão do que foi montado, do que mudou, das ferramentas usadas e da dashboard aplicada.
+
+## 10. Dashboard e painel
+
+Arquivos: `dashboard/index.html`, `dashboard/painel/index.html` e `docs/10-dashboard-explicada.md`
+
+Dashboard é a vitrine visual de decisão: fonte, gráficos, calculadora, condições gerais, exceções e tabela final.
+
+## 11. Apresentação final
+
+Arquivos: `docs/03-apresentacao-20min.md` e `output/apresentacao-final-novo-ambiente.pptx`
+
+Fio: problema → discovery → desenho → condições gerais → protótipo → resultado → exceções → calculadora → áreas → arquitetura → piloto → fechamento.
+
+## Frase central
+
+A IA lê e organiza; a regra valida; a pessoa decide a exceção.
