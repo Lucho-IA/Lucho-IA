@@ -34,7 +34,32 @@ label{margin-right:16px}a{color:#0b6b8a;font-weight:700}
 <p>PDF fictício da Oficina Modelo Móveis, tabela nº 27, vigência a partir de 04/01/2027, 5 páginas. Página 5 escaneada lida por OCR/visão e marcada para conferência.</p>
 <p>Documento explicativo: <a href="https://github.com/Lucho-IA/Lucho-IA/blob/main/projetos/novo-ambiente-case-ia-automacao/docs/10-dashboard-explicada.md">Dashboard explicada</a></p><p><a href="painel/">Painel explicado</a> · <a href="dados/">Dados e decisão</a> · <a href="sql/">SQL visual</a> · <a href="powerbi/">Power BI visual</a> · <a href="ml-json/">scikit-learn e matplotlib</a></p>
 </section>
-<section class="card" id="calculadora">
+<section class="card">
+<h2>Gráficos</h2>
+<div class="grid">
+<div>
+<h3>Itens por status</h3>
+<svg viewBox="0 0 340 210" width="100%" role="img" aria-label="Gráfico de itens por status">
+<rect x="20" y="25" width="270" height="30" fill="#1f7a5c"/><text x="20" y="18">Prontos: 90</text>
+<rect x="20" y="75" width="27" height="30" fill="#c0392b"/><text x="55" y="95">Decisão humana: 9</text>
+<rect x="20" y="120" width="6" height="24" fill="#d4a017"/><text x="34" y="137">Promoção: 1</text>
+<rect x="20" y="155" width="12" height="24" fill="#6c5ce7"/><text x="40" y="172">Sob consulta: 2</text>
+<rect x="170" y="155" width="12" height="24" fill="#7f8c8d"/><text x="190" y="172">Indisponível: 2</text>
+</svg>
+</div>
+<div>
+<h3>Preço médio por grade</h3>
+<svg viewBox="0 0 360 220" width="100%" role="img" aria-label="Gráfico de preço médio por grade">
+<rect x="30" y="105" width="44" height="80" fill="#2e86ab"/><text x="28" y="205">Grade 1</text>
+<rect x="95" y="88" width="44" height="97" fill="#2e86ab"/><text x="93" y="205">Grade 2</text>
+<rect x="160" y="68" width="44" height="117" fill="#2e86ab"/><text x="158" y="205">Grade 3</text>
+<rect x="225" y="48" width="44" height="137" fill="#2e86ab"/><text x="223" y="205">Grade 4</text>
+<rect x="290" y="28" width="44" height="157" fill="#8e5a2b"/><text x="292" y="205">Couro</text>
+</svg>
+<p>scikit-learn: cada grade acima soma em média R$ 1.189,88.</p>
+</div>
+</div>
+</section><section class="card" id="calculadora">
 <h2>Calculadora de preço final</h2>
 <p>Escolha o item e clique nas regras do fornecedor.</p>
 <select id="itemSelect"></select>
