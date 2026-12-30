@@ -45,6 +45,10 @@ Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): 
 6. **SQL**: [`sql/`](sql/) · **Dashboard**: [`dashboard/index.html`](dashboard/index.html) · **Power BI**: [`powerbi/`](powerbi/)
 5. **Carta de apresentação** no modelo do candidato: [`docs/carta-apresentacao.md`](docs/carta-apresentacao.md)
 
+## Etapas explicadas
+
+Documento que amarra e-mail, condições gerais, código e ferramentas: [`docs/08-etapas-explicadas.md`](docs/08-etapas-explicadas.md).
+
 ## Resultado no PDF de exemplo
 - **104 itens** produto/variação/preço extraídos das 5 páginas (inclui a página 5 escaneada, lida via OCR/visão e marcada para conferência).
 - **90 itens prontos** e **14 na fila de revisão humana** — nada é "corrigido" em silêncio.

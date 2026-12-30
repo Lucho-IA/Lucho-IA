@@ -33,3 +33,6 @@ Carta no seu modelo, adaptada para esta vaga.
 
 ## Frase que resume tudo
 "A IA lê e organiza; a regra valida; a pessoa decide a exceção. Assim a gente ganha velocidade sem publicar preço errado em escala."
+
+
+Documento de apoio com todas as etapas explicadas: `docs/08-etapas-explicadas.md`.

@@ -105,3 +105,6 @@ Piloto com um fornecedor por um ciclo: medir tempo antes/depois, percentual auto
 Próximos passos: entrada por e-mail/Drive com n8n, Make ou Power Automate; tela de aprovação da fila humana; publicação por API no ERP/CRM; monitoramento de nova tabela e mudança de preço; treinamento da equipe.
 
 Fechamento: eu não automatizei só a digitação. Eu organizei a regra do negócio para ganhar velocidade sem publicar preço errado em escala.
+
+
+Documento de apoio com todas as etapas explicadas: `docs/08-etapas-explicadas.md`.
