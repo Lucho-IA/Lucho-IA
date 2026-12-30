@@ -1,3 +1,7 @@
+-- Organized queries for the SQL case
+-- Use each query when you need to answer a specific business question.
+-- Rule: never overwrite table price. IPI, freight, discount and COM are separate layers.
+
 -- 1) Summary by status
 SELECT status, COUNT(*) AS items
 FROM price_items

@@ -15,7 +15,9 @@ SCHEMA_PATH = ROOT / "sql" / "schema.sql"
 
 def main() -> None:
     connection = sqlite3.connect(DB_PATH)
+    connection.execute("PRAGMA foreign_keys = ON")
     connection.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
+    connection.execute("DELETE FROM price_history")
     connection.execute("DELETE FROM human_review_queue")
     connection.execute("DELETE FROM price_items")
     connection.execute("DELETE FROM products")
@@ -25,7 +27,7 @@ def main() -> None:
 
     for row in rows:
         connection.execute(
-            "INSERT OR IGNORE INTO products VALUES (?, ?, ?)",
+            "INSERT OR IGNORE INTO products (product_code, product_name, measurements_cm) VALUES (?, ?, ?)",
             (row["code"], row["product"], row["measurements_cm"] or None),
         )
         price = float(row["price_brl"]) if row["price_brl"] else None
@@ -47,15 +49,18 @@ def main() -> None:
             ),
         )
         if row["status"] != "ok":
+            item_id = connection.execute(
+                "SELECT item_id FROM price_items WHERE product_code = ? AND variation = ?",
+                (row["code"], row["variation"]),
+            ).fetchone()[0]
             connection.execute(
                 """
                 INSERT INTO human_review_queue
-                (product_code, variation, reason, suggested_action)
-                VALUES (?, ?, ?, ?)
+                (item_id, reason, suggested_action)
+                VALUES (?, ?, ?)
                 """,
                 (
-                    row["code"],
-                    row["variation"],
+                    item_id,
                     row["note"] or row["status"],
                     "Human decision required before publishing price.",
                 ),
