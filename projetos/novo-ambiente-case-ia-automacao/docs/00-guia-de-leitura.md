@@ -14,14 +14,14 @@ Arquivo: `docs/02-desenho-solucao.md`
 Responde: onde entra a IA, onde entra a conferência humana e como o fluxo funciona de ponta a ponta.
 
 ## 4. Resposta 3 do case — protótipo
-Arquivo: `src/extrair_precos.py`
+Arquivo: `src/extract_prices.py`
 É o script em Python que lê o PDF e gera a planilha. Você não precisa decorar o código: saiba explicar a entrada (PDF), o processamento (leitura, normalização e validação) e a saída (planilha com fila de revisão).
 
 ## 5. Resultado para conferir
 Pasta: `output/`
-- `precos.csv` — todos os itens produto/variação/preço.
-- `revisao_humana.csv` — só o que precisa de conferência, com o motivo.
-- `resumo.json` — contadores do processamento.
+- `prices.csv` — todos os itens produto/variação/preço.
+- `human_review.csv` — só o que precisa de conferência, com o motivo.
+- `summary.json` — contadores do processamento.
 
 ## 6. Para apresentar
 Arquivo: `docs/03-apresentacao-20min.md`

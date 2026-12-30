@@ -33,8 +33,8 @@ O PDF de exemplo é uma tabela de preços fictícia; os dados foram inventados e
 |---|---|
 | 1. Discovery | `docs/01-discovery.md` |
 | 2. Desenho da solução | `docs/02-desenho-solucao.md` |
-| 3. Protótipo em Python | `src/extrair_precos.py` |
-| Planilha gerada | `output/precos.csv` e `output/revisao_humana.csv` |
+| 3. Protótipo em Python | `src/extract_prices.py` |
+| Planilha gerada | `output/prices.csv` e `output/human_review.csv` |
 | Material de apresentação | `docs/03-apresentacao-20min.md` |
 | Resumo das ferramentas | `README.md` |
 | PDF de exemplo | `data/` (ver `data/README.md`) |

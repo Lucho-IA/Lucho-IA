@@ -63,16 +63,16 @@ Sintaxe: `//` é divisão inteira; `<` compara. **Decisão:** preço abaixo da m
 
 ## Passo 5 — Dashboard e planilha (`write_outputs`, linhas 317 a 382)
 ```python
-dump_csv(out_dir / "precos.csv", items_sorted)          # todos os itens
+dump_csv(out_dir / "prices.csv", items_sorted)          # todos os itens
 review = [i for i in items_sorted if i.status != "ok"]  # só exceções
-dump_csv(out_dir / "revisao_humana.csv", review)
-(out_dir / "resumo.json").write_text(json.dumps({
+dump_csv(out_dir / "human_review.csv", review)
+(out_dir / "summary.json").write_text(json.dumps({
     "total_itens": len(items_sorted),                   # dashboard em números
     "fila_revisao": len(review),
     "por_status": {...}}))
 from openpyxl import Workbook                           # planilha Excel formatada
 ```
-Sintaxe: a lista com `if` dentro filtra só o que interessa; `len()` conta; `json.dumps` transforma números em arquivo de dashboard. **Sai:** `precos.xlsx` (abas Preços, Revisão humana e Leia-me), CSVs e `resumo.json`.
+Sintaxe: a lista com `if` dentro filtra só o que interessa; `len()` conta; `json.dumps` transforma números em arquivo de dashboard. **Sai:** `prices.xlsx` (abas Preços, Revisão humana e Leia-me), CSVs e `summary.json`.
 
 ## Resumo do caminho
 `PDF → extract_pages → parse_* → apply_corrections → flag_outliers → write_outputs → planilha + dashboard`

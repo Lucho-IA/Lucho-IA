@@ -1,0 +1,15 @@
+code,product,variation,measurements_cm,price_brl,original_price,status,note,page,source
+ALE-65,Banqueta Alecrim,Freijó,,1390.0,"1.650,00 -> 1.390,00 (promotion)",promotion,Preço promocional; conferir validade no documento e preço cheio após o prazo.,4,text
+ARD-160,Aparador Ardósia,Laca colorida,,,sob consulta,on_request,Preço não publicado; consultar fornecedor.,4,text
+CAL-01,Mesa de centro Calcário,Freijó,100×60×35,3780.0,"3.780,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+CAL-01,Mesa de centro Calcário,Travertino,100×60×35,4250.0,"4.250,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+CAM-01,Poltrona Cambará,Única · Couro,78×82×95,7940.0,"7.490,00 -> 7.940,00. (correction)",review,Valor corrigido na seção 'Correções desta edição'; conferir antes de publicar.,2,correction
+CAM-01,Poltrona Cambará,Única · Grade 4,78×82×95,,—,unavailable,Variação não ofertada nesta grade.,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Couro,100×100×75,,sob consulta,on_request,Preço não publicado; consultar fornecedor.,2,text
+JAT-02,Sofá Jatobá,3 lugares · Grade 2,220×95×80,1389.0,"1.389,00",review,"Outlier: R$ 1.389,00 está muito abaixo das demais variações de JAT-02 (mediana R$ 15.210,00), Provável dígito faltante no PDF; NÃO corrigir sem confirmar com o fornecedor,",2,text
+JUC-01,Poltrona Juçara,Única · Couro,80×85×90,7350.0,"7.350,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 1,80×85×90,5290.0,"5.290,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 2,80×85×90,5640.0,"5.640,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 3,80×85×90,6180.0,"6.180,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 4,80×85×90,,—,unavailable,Variação não ofertada nesta grade.,5,ocr
+QUA-45,Mesa lateral Quartzo,Travertino,,2350.0,2.350,review,Item sai de linha em 31/03/2027; pedidos aceitos até essa data.,4,text

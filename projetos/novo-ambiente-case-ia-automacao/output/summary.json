@@ -1,0 +1,19 @@
+{
+  "file": "tabela-precos-exemplo.pdf",
+  "pages": 5,
+  "pages_escaneadas": [
+    5
+  ],
+  "applied_corrections": [
+    "CAM-01 Única · Couro: 7.490,00 -> 7.940,00."
+  ],
+  "total_items": 104,
+  "review_queue": 14,
+  "by_status": {
+    "ok": 90,
+    "on_request": 2,
+    "promotion": 1,
+    "review": 9,
+    "unavailable": 2
+  }
+}

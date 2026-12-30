@@ -10,7 +10,7 @@ Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): 
 ## Entregas
 1. **Discovery** — quem entrevistar e o que medir: [`docs/01-discovery.md`](docs/01-discovery.md)
 2. **Desenho da solução** — onde entra IA e onde entra conferência humana: [`docs/02-desenho-solucao.md`](docs/02-desenho-solucao.md)
-3. **Protótipo em Python** — lê o PDF de exemplo e gera planilha com produto, variação e preço: [`src/extrair_precos.py`](src/extrair_precos.py)
+3. **Protótipo em Python** — lê o PDF de exemplo e gera planilha com produto, variação e preço: [`src/extract_prices.py`](src/extract_prices.py)
 4. **Apresentação de 20 minutos** (roteiro): [`docs/03-apresentacao-20min.md`](docs/03-apresentacao-20min.md)
 5. **Carta de apresentação** no modelo do candidato: [`docs/carta-apresentacao.md`](docs/carta-apresentacao.md)
 
@@ -28,11 +28,11 @@ Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): 
 ## Como rodar
 ```bash
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python src/extrair_precos.py data/tabela-precos-exemplo.pdf \
+.venv/bin/python src/extract_prices.py data/tabela-precos-exemplo.pdf \
   --ocr-text data/pagina-5-ocr.txt --out output
 .venv/bin/python -m unittest discover -s tests -v
 ```
-Saídas em `output/`: `precos.xlsx` (abas Preços, Revisão humana e Leia-me), `precos.csv`, `revisao_humana.csv` e `resumo.json`.
+Saídas em `output/`: `prices.xlsx` (abas Preços, Revisão humana e Leia-me), `prices.csv`, `human_review.csv` e `summary.json`.
 
 > O PDF de exemplo tem dados fictícios, criados para o case. Em produção, o `--ocr-text` é substituído por Tesseract ou modelo de visão, e a entrada chega por e-mail/Drive via n8n, Make ou Power Automate (ver desenho da solução).
 

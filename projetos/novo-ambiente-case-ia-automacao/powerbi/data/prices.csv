@@ -1,0 +1,105 @@
+code,product,variation,measurements_cm,price_brl,original_price,status,note,page,source
+ALE-65,Banqueta Alecrim,Freijó,,1390.0,"1.650,00 -> 1.390,00 (promotion)",promotion,Preço promocional; conferir validade no documento e preço cheio após o prazo.,4,text
+ALE-65,Banqueta Alecrim,Preto fosco,,1480.0,"1.480,00",ok,,4,text
+ALE-75,Banqueta Alecrim,Freijó,,1720.0,"1.720,00",ok,,4,text
+ALE-75,Banqueta Alecrim,Preto fosco,,1560.0,"1.560,00",ok,,4,text
+ARD-160,Aparador Ardósia,Freijó,,5980.0,"5.980,00",ok,,4,text
+ARD-160,Aparador Ardósia,Laca colorida,,,sob consulta,on_request,Preço não publicado; consultar fornecedor.,4,text
+ARD-160,Aparador Ardósia,Nogueira,,6420.0,"6.420,00",ok,,4,text
+ARO-01,Chaise Aroeira,Única · Couro,165×70×85,9880.0,"9.880,00",ok,,2,text
+ARO-01,Chaise Aroeira,Única · Grade 1,165×70×85,6120.0,"6.120,00",ok,,2,text
+ARO-01,Chaise Aroeira,Única · Grade 2,165×70×85,6540.0,"6.540,00",ok,,2,text
+ARO-01,Chaise Aroeira,Única · Grade 3,165×70×85,7200.0,"7.200,00",ok,,2,text
+ARO-01,Chaise Aroeira,Única · Grade 4,165×70×85,7690.0,"7.690,00",ok,,2,text
+BAS-180,Mesa de jantar Basalto,Freijó,,6850.0,"6.850,00",ok,,4,text
+BAS-180,Mesa de jantar Basalto,Laca off-white,,6240.0,"6.240,00",ok,,4,text
+BAS-180,Mesa de jantar Basalto,Nogueira,,7320.0,"7.320,00",ok,,4,text
+BAS-220,Mesa de jantar Basalto,Freijó,,8190.0,"8.190,00",ok,,4,text
+BAS-220,Mesa de jantar Basalto,Laca off-white,,7450.0,"7.450,00",ok,,4,text
+BAS-220,Mesa de jantar Basalto,Nogueira,,8760.0,"8.760,00",ok,,4,text
+CAL-01,Mesa de centro Calcário,Freijó,100×60×35,3780.0,"3.780,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+CAL-01,Mesa de centro Calcário,Travertino,100×60×35,4250.0,"4.250,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+CAM-01,Poltrona Cambará,Única · Couro,78×82×95,7940.0,"7.490,00 -> 7.940,00. (correction)",review,Valor corrigido na seção 'Correções desta edição'; conferir antes de publicar.,2,correction
+CAM-01,Poltrona Cambará,Única · Grade 1,78×82×95,4290.0,"4.290,00",ok,,2,text
+CAM-01,Poltrona Cambará,Única · Grade 2,78×82×95,4580.0,"4.580,00",ok,,2,text
+CAM-01,Poltrona Cambará,Única · Grade 3,78×82×95,5040.0,"5.040,00",ok,,2,text
+CAM-01,Poltrona Cambará,Única · Grade 4,78×82×95,,—,unavailable,Variação não ofertada nesta grade.,2,text
+ING-01,Poltrona Ingá,Com braços · Couro,75×80×78,5950.0,"5.950,00",ok,,2,text
+ING-01,Poltrona Ingá,Com braços · Grade 1,75×80×78,3690.0,"3.690,00",ok,,2,text
+ING-01,Poltrona Ingá,Com braços · Grade 2,75×80×78,3940.0,"3.940,00",ok,,2,text
+ING-01,Poltrona Ingá,Com braços · Grade 3,75×80×78,4340.0,"4.340,00",ok,,2,text
+ING-01,Poltrona Ingá,Com braços · Grade 4,75×80×78,4630.0,"4.630,00",ok,,2,text
+ING-02,Poltrona Ingá,Sem braços · Couro,62×80×78,5080.0,"5.080,00",ok,,2,text
+ING-02,Poltrona Ingá,Sem braços · Grade 1,62×80×78,3150.0,"3.150,00",ok,,2,text
+ING-02,Poltrona Ingá,Sem braços · Grade 2,62×80×78,3360.0,"3.360,00",ok,,2,text
+ING-02,Poltrona Ingá,Sem braços · Grade 3,62×80×78,3700.0,"3.700,00",ok,,2,text
+ING-02,Poltrona Ingá,Sem braços · Grade 4,62×80×78,3950.0,"3.950,00",ok,,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Couro,100×100×75,,sob consulta,on_request,Preço não publicado; consultar fornecedor.,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Grade 1,100×100×75,5980.0,"5.980,00",ok,,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Grade 2,100×100×75,6390.0,"6.390,00",ok,,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Grade 3,100×100×75,7040.0,"7.040,00",ok,,2,text
+IPE-01,Sofá Ipê,Módulo de canto · Grade 4,100×100×75,7510.0,"7.510,00",ok,,2,text
+IPE-02,Sofá Ipê,Módulo central · Couro,90×100×75,7860.0,"7.860,00",ok,,2,text
+IPE-02,Sofá Ipê,Módulo central · Grade 1,90×100×75,4870.0,"4.870,00",ok,,2,text
+IPE-02,Sofá Ipê,Módulo central · Grade 2,90×100×75,5200.0,"5.200,00",ok,,2,text
+IPE-02,Sofá Ipê,Módulo central · Grade 3,90×100×75,5730.0,"5.730,00",ok,,2,text
+IPE-02,Sofá Ipê,Módulo central · Grade 4,90×100×75,6110.0,"6.110,00",ok,,2,text
+IPE-03,Sofá Ipê,Módulo chaise · Couro,90×160×75,10720.0,"10.720,00",ok,,3,text
+IPE-03,Sofá Ipê,Módulo chaise · Grade 1,90×160×75,6640.0,"6.640,00",ok,,3,text
+IPE-03,Sofá Ipê,Módulo chaise · Grade 2,90×160×75,7090.0,"7.090,00",ok,,3,text
+IPE-03,Sofá Ipê,Módulo chaise · Grade 3,90×160×75,7810.0,"7.810,00",ok,,3,text
+IPE-03,Sofá Ipê,Módulo chaise · Grade 4,90×160×75,8340.0,"8.340,00",ok,,3,text
+IPE-04,Sofá Ipê,Pufe do módulo · Couro,90×90×42,3840.0,"3.840,00",ok,,3,text
+IPE-04,Sofá Ipê,Pufe do módulo · Grade 1,90×90×42,2380.0,"2.380,00",ok,,3,text
+IPE-04,Sofá Ipê,Pufe do módulo · Grade 2,90×90×42,2540.0,"2.540,00",ok,,3,text
+IPE-04,Sofá Ipê,Pufe do módulo · Grade 3,90×90×42,2800.0,"2.800,00",ok,,3,text
+IPE-04,Sofá Ipê,Pufe do módulo · Grade 4,90×90×42,2990.0,"2.990,00",ok,,3,text
+JAT-01,Sofá Jatobá,2 lugares · Couro,180×95×80,15900.0,"15.900,00",ok,,2,text
+JAT-01,Sofá Jatobá,2 lugares · Grade 1,180×95×80,9870.0,"9.870,00",ok,,2,text
+JAT-01,Sofá Jatobá,2 lugares · Grade 2,180×95×80,10540.0,"10.540,00",ok,,2,text
+JAT-01,Sofá Jatobá,2 lugares · Grade 3,180×95×80,11620.0,"11.620,00",ok,,2,text
+JAT-01,Sofá Jatobá,2 lugares · Grade 4,180×95×80,12380.0,"12.380,00",ok,,2,text
+JAT-02,Sofá Jatobá,3 lugares · Couro,220×95×80,20850.0,"20.850,00",ok,,2,text
+JAT-02,Sofá Jatobá,3 lugares · Grade 1,220×95×80,12950.0,"12.950,00",ok,,2,text
+JAT-02,Sofá Jatobá,3 lugares · Grade 2,220×95×80,1389.0,"1.389,00",review,"Outlier: R$ 1.389,00 está muito abaixo das demais variações de JAT-02 (mediana R$ 15.210,00), Provável dígito faltante no PDF; NÃO corrigir sem confirmar com o fornecedor,",2,text
+JAT-02,Sofá Jatobá,3 lugares · Grade 3,220×95×80,15210.0,"15.210,00",ok,,2,text
+JAT-02,Sofá Jatobá,3 lugares · Grade 4,220×95×80,16240.0,"16.240,00",ok,,2,text
+JAT-03,Sofá Jatobá,3 lugares com chaise · Couro,280×160×80,28140.0,"28.140,00",ok,,2,text
+JAT-03,Sofá Jatobá,3 lugares com chaise · Grade 1,280×160×80,17480.0,"17.480,00",ok,,2,text
+JAT-03,Sofá Jatobá,3 lugares com chaise · Grade 2,280×160×80,18750.0,"18.750,00",ok,,2,text
+JAT-03,Sofá Jatobá,3 lugares com chaise · Grade 3,280×160×80,20530.0,"20.530,00",ok,,2,text
+JAT-03,Sofá Jatobá,3 lugares com chaise · Grade 4,280×160×80,21920.0,"21.920,00",ok,,2,text
+JUC-01,Poltrona Juçara,Única · Couro,80×85×90,7350.0,"7.350,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 1,80×85×90,5290.0,"5.290,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 2,80×85×90,5640.0,"5.640,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 3,80×85×90,6180.0,"6.180,00",review,Página escaneada lida via OCR/visão; conferir visualmente.,5,ocr
+JUC-01,Poltrona Juçara,Única · Grade 4,80×85×90,,—,unavailable,Variação não ofertada nesta grade.,5,ocr
+PER-01,Sofá Peroba,2 lugares · Couro,170×90×82,13960.0,"13.960,00",ok,,3,text
+PER-01,Sofá Peroba,2 lugares · Grade 1,170×90×82,8640.0,"8.640,00",ok,,3,text
+PER-01,Sofá Peroba,2 lugares · Grade 2,170×90×82,9230.0,"9.230,00",ok,,3,text
+PER-01,Sofá Peroba,2 lugares · Grade 3,170×90×82,10170.0,"10.170,00",ok,,3,text
+PER-01,Sofá Peroba,2 lugares · Grade 4,170×90×82,10860.0,"10.860,00",ok,,3,text
+PER-02,Sofá Peroba,3 lugares · Couro,210×90×82,17730.0,"17.730,00",ok,,3,text
+PER-02,Sofá Peroba,3 lugares · Grade 1,210×90×82,10980.0,"10.980,00",ok,,3,text
+PER-02,Sofá Peroba,3 lugares · Grade 2,210×90×82,11730.0,"11.730,00",ok,,3,text
+PER-02,Sofá Peroba,3 lugares · Grade 3,210×90×82,12920.0,"12.920,00",ok,,3,text
+PER-02,Sofá Peroba,3 lugares · Grade 4,210×90×82,13800.0,"13.800,00",ok,,3,text
+QUA-45,Mesa lateral Quartzo,Mármore Marquina,,2690.0,"2.690,00",ok,,4,text
+QUA-45,Mesa lateral Quartzo,Mármore branco,,2480.0,"2.480,00",ok,,4,text
+QUA-45,Mesa lateral Quartzo,Travertino,,2350.0,2.350,review,Item sai de linha em 31/03/2027; pedidos aceitos até essa data.,4,text
+SAL-01,Cadeira Sálvia,"Freijó, couro",,2380.0,"2.380,00",ok,,4,text
+SAL-01,Cadeira Sálvia,"Freijó, tecido Grade 1",,1890.0,"1.890,00",ok,,4,text
+SAL-01,Cadeira Sálvia,"Freijó, tecido Grade 2",,2040.0,"2.040,00",ok,,4,text
+SAL-01,Cadeira Sálvia,"Nogueira, couro",,2480.0,"2.480,00",ok,,4,text
+SAL-01,Cadeira Sálvia,"Nogueira, tecido Grade 1",,1990.0,"1.990,00",ok,,4,text
+SAL-01,Cadeira Sálvia,"Nogueira, tecido Grade 2",,2140.0,"2.140,00",ok,,4,text
+SEI-01,Pufe Seixo,Redondo Ø 50 · Couro,50×50×42,2010.0,"2.010,00",ok,,3,text
+SEI-01,Pufe Seixo,Redondo Ø 50 · Grade 1,50×50×42,1240.0,"1.240,00",ok,,3,text
+SEI-01,Pufe Seixo,Redondo Ø 50 · Grade 2,50×50×42,1320.0,"1.320,00",ok,,3,text
+SEI-01,Pufe Seixo,Redondo Ø 50 · Grade 3,50×50×42,1460.0,"1.460,00",ok,,3,text
+SEI-01,Pufe Seixo,Redondo Ø 50 · Grade 4,50×50×42,1560.0,"1.560,00",ok,,3,text
+SEI-02,Pufe Seixo,Redondo Ø 70 · Couro,70×70×42,2730.0,"2.730,00",ok,,3,text
+SEI-02,Pufe Seixo,Redondo Ø 70 · Grade 1,70×70×42,1690.0,"1.690,00",ok,,3,text
+SEI-02,Pufe Seixo,Redondo Ø 70 · Grade 2,70×70×42,1800.0,"1.800,00",ok,,3,text
+SEI-02,Pufe Seixo,Redondo Ø 70 · Grade 3,70×70×42,1990.0,"1.990,00",ok,,3,text
+SEI-02,Pufe Seixo,Redondo Ø 70 · Grade 4,70×70×42,2120.0,"2.120,00",ok,,3,text

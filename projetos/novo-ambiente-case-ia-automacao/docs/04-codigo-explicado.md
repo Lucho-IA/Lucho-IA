@@ -1,6 +1,6 @@
 # Código explicado para leigos — como no VS Code
 
-Abra `src/extrair_precos.py` no VS Code e acompanhe pelos números de linha. O programa tem 434 linhas, mas a ideia cabe em 4 etapas:
+Abra `src/extract_prices.py` no VS Code e acompanhe pelos números de linha. O programa tem 434 linhas, mas a ideia cabe em 4 etapas:
 
 ```
 PDF ──► 1. LER ──► 2. INTERPRETAR ──► 3. DECIDIR ──► 4. MOSTRAR (planilha/dashboard)
@@ -34,9 +34,9 @@ Regra de ouro do programa: **a máquina lê e organiza; a regra valida; a pessoa
 
 ## Etapa 4 — Mostrar: planilha e dashboard (linhas 317 a 382)
 `write_outputs` (linha 317) gera:
-- `precos.xlsx` com 3 abas: **Preços** (tudo), **Revisão humana** (só exceções, destacadas em amarelo) e **Leia-me**;
-- `precos.csv` e `revisao_humana.csv` para outros sistemas consumirem;
-- `resumo.json`, o "dashboard" em números: total de itens, quantos prontos, quantos em revisão e quais correções foram aplicadas.
+- `prices.xlsx` com 3 abas: **Preços** (tudo), **Revisão humana** (só exceções, destacadas em amarelo) e **Leia-me**;
+- `prices.csv` e `human_review.csv` para outros sistemas consumirem;
+- `summary.json`, o "dashboard" em números: total de itens, quantos prontos, quantos em revisão e quais correções foram aplicadas.
 
 ## Quem comanda tudo (linhas 384 a 434)
 `main` (linha 384) é o maestro: recebe o PDF, chama ler → interpretar → decidir → mostrar, remove duplicidades e imprime o placar final:
