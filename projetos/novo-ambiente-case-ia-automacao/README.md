@@ -4,6 +4,9 @@ Protótipo e planejamento para o case prático de **Analista de IA e Automação
 
 **Autor:** Luiz Carlos de Sá Peixoto Uchoa Junior
 
+## Comece aqui
+Novo no projeto? Leia primeiro o [guia de leitura](docs/00-guia-de-leitura.md): ele mostra a ordem certa para entender tudo sem se perder.
+
 ## Entregas
 1. **Discovery** — quem entrevistar e o que medir: [`docs/01-discovery.md`](docs/01-discovery.md)
 2. **Desenho da solução** — onde entra IA e onde entra conferência humana: [`docs/02-desenho-solucao.md`](docs/02-desenho-solucao.md)
