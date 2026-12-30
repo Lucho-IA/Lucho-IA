@@ -106,6 +106,41 @@ SELECT * FROM price_history WHERE item_id = :item_id;</pre>
 <p>Porque mostra fonte, indicador, gráfico, exceção, regra aplicada, calculadora e tabela final em uma experiência visual de decisão. Código fica no Git; decisão fica no painel.</p>
 <p><a href="../">Voltar para dashboard principal</a></p>
 </section>
-</main>
+<section class="card">
+<h2>10. Códigos de cada linguagem</h2>
+<h3>Python — leitura e validação</h3>
+<pre>def parse_brl(text):
+    # transforma preço brasileiro em número
+    ...
+
+def flag_outliers(items):
+    # sinaliza preço fora do padrão sem corrigir sozinho
+    ...</pre>
+<h3>SQL — consulta de decisão</h3>
+<pre>SELECT code, product, variation, price_brl, status
+FROM price_items
+WHERE status = 'ok';</pre>
+<h3>JavaScript — calculadora</h3>
+<pre>let total = useCom ? comPrice : basePrice;
+if (useIpi) total *= 1.05;
+if (useCash) total *= 0.97;
+const downPayment = total * 0.30;</pre>
+<h3>Power Query — tratamento</h3>
+<pre>let
+    Source = Csv.Document(File.Contents("prices.csv")),
+    Typed = Table.TransformColumnTypes(Source, {{"price_brl", type number}})
+in
+    Typed</pre>
+<h3>DAX — medidas Power BI</h3>
+<pre>Total Items = COUNTROWS(PriceItems)
+Ready Items = CALCULATE([Total Items], PriceItems[status] = "ok")
+Automation Rate = DIVIDE([Ready Items], [Total Items])</pre>
+<h3>scikit-learn — outlier</h3>
+<pre>model = IsolationForest(contamination=0.03, random_state=42)
+labels = model.fit_predict(price_ratio_to_product_median)</pre>
+<h3>matplotlib — gráfico</h3>
+<pre>plt.bar(status_counts.keys(), status_counts.values())
+plt.title("Itens por status")</pre>
+</section></main>
 </body>
 </html>
